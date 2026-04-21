@@ -1,0 +1,6 @@
+@echo off
+echo Installing required packages...
+python -m pip install -r requirements.txt
+echo Starting ML Pipeline Application...
+python -m streamlit run app.py
+pause
